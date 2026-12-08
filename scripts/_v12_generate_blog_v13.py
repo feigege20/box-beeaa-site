@@ -93,11 +93,11 @@ BLOG_1 = {
 </ul>
 
 <h2>Next Steps</h2>
-<p>For a detailed quote with your preferred Incoterm, email <a href="mailto:kexin@beeaa.com">kexin@beeaa.com</a> or WhatsApp <a href="https://wa.me/8613590555309">+86 13590555309</a> with: product specs, quantity, destination port, preferred Incoterm. We respond within 12 hours with full cost breakdown.</p>
+<p>For a detailed quote with your preferred Incoterm, email <a href="mailto:kexin@beeaa.com">kexin@beeaa.com</a> or WhatsApp <a href="https://wa.me/8613535880002">+86 13535880002</a> with: product specs, quantity, destination port, preferred Incoterm. We respond within 12 hours with full cost breakdown.</p>
 
 <h2>About KeXinMaterials</h2>
 <p>KeXinMaterials (Guangdong) Co., Ltd. is a source factory for 9 product lines of protective cases: military tactical, drone, instrument, waterproof, medical, engineering plastic, tool box, camera/stage, and trolley case. 18,000㎡ facility, 60+ machines, 20+ patents, ISO9001/ROHS/CE certified. OEM/ODM since 2014, exporting to 50+ countries. EXW Shenzhen / FOB Shenzhen or Ningbo / CIF to 30+ major ports worldwide.</p>
-<p>Email: <a href="mailto:kexin@beeaa.com">kexin@beeaa.com</a> | WhatsApp: <a href="https://wa.me/8613590555309">+86 13590555309</a> (same as phone/WeChat)</p>
+<p>Email: <a href="mailto:kexin@beeaa.com">kexin@beeaa.com</a> | WhatsApp: <a href="https://wa.me/8613535880002">+86 13535880002</a> (same as phone/WeChat)</p>
 """,
 }
 
@@ -224,11 +224,11 @@ BLOG_2 = {
 </ol>
 
 <h2>Next Steps</h2>
-<p>For factory evaluation support or to request our 12-point scorecard, email <a href="mailto:kexin@beeaa.com">kexin@beeaa.com</a> or WhatsApp <a href="https://wa.me/8613590555309">+86 13590555309</a>. We provide free factory tour (Shenzhen/Ningbo) and 3rd-party audit coordination.</p>
+<p>For factory evaluation support or to request our 12-point scorecard, email <a href="mailto:kexin@beeaa.com">kexin@beeaa.com</a> or WhatsApp <a href="https://wa.me/8613535880002">+86 13535880002</a>. We provide free factory tour (Shenzhen/Ningbo) and 3rd-party audit coordination.</p>
 
 <h2>About KeXinMaterials</h2>
 <p>KeXinMaterials (Guangdong) Co., Ltd. — source factory for 9 protective case product lines. 18,000㎡ facility, 60+ machines, 20+ patents, ISO9001/ROHS/CE certified. OEM/ODM since 2014, exporting to 50+ countries. EXW Shenzhen / FOB Ningbo / CIF to 30+ major ports.</p>
-<p>Email: <a href="mailto:kexin@beeaa.com">kexin@beeaa.com</a> | WhatsApp: <a href="https://wa.me/8613590555309">+86 13590555309</a></p>
+<p>Email: <a href="mailto:kexin@beeaa.com">kexin@beeaa.com</a> | WhatsApp: <a href="https://wa.me/8613535880002">+86 13535880002</a></p>
 """,
 }
 

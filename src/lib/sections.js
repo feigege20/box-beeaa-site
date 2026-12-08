@@ -49,7 +49,7 @@ export function sectionHero({ title, subtitle, image, lang, primaryCta, secondar
     <p>${esc(subtitle)}</p>
     <div class="hero-cta">
       <a href="#contact" class="btn btn-lg cta-orange">${esc(primaryCta || (lang === "zh" ? "📧 立即询盘" : "📧 Email Inquiry"))}</a>
-      <a href="https://wa.me/8613590555309" class="btn btn-lg cta-green" target="_blank" rel="noopener">${lang === "zh" ? "💬 WhatsApp" : "💬 WhatsApp"}</a>
+      <a href="https://wa.me/8613535880002" class="btn btn-lg cta-green" target="_blank" rel="noopener">${lang === "zh" ? "💬 WhatsApp" : "💬 WhatsApp"}</a>
     </div>
     ${image ? `<div style="margin-top:3rem;">${image}</div>` : ""}
   </div>

@@ -172,8 +172,8 @@ BLOG_7 = {
 </ul>
 
 <h2>Next Steps</h2>
-<p>For ROHS/REACH test reports, REACH SVHC declaration, or compliance audit, email <a href="mailto:kexin@beeaa.com">kexin@beeaa.com</a> or WhatsApp <a href="https://wa.me/8613590555309">+86 13590555309</a>. We provide free ROHS test report with orders 1,000+ units, REACH SVHC declaration on request.</p>
-<p>Email: <a href="mailto:kexin@beeaa.com">kexin@beeaa.com</a> | WhatsApp: <a href="https://wa.me/8613590555309">+86 13590555309</a></p>
+<p>For ROHS/REACH test reports, REACH SVHC declaration, or compliance audit, email <a href="mailto:kexin@beeaa.com">kexin@beeaa.com</a> or WhatsApp <a href="https://wa.me/8613535880002">+86 13535880002</a>. We provide free ROHS test report with orders 1,000+ units, REACH SVHC declaration on request.</p>
+<p>Email: <a href="mailto:kexin@beeaa.com">kexin@beeaa.com</a> | WhatsApp: <a href="https://wa.me/8613535880002">+86 13535880002</a></p>
 """,
 }
 
@@ -246,7 +246,7 @@ def make_cluster_html(cluster, lang):
       <li>ISO9001, ROHS, CE, SGS, IP67 certified</li>
       <li>OEM/ODM since 2014, 30-45 day delivery</li>
       <li>EXW Shenzhen/FOB Ningbo, T/T 30% deposit</li>
-      <li>kexin@beeaa.com | +86 13590555309 | WhatsApp same</li>
+      <li>kexin@beeaa.com | +86 13535880002 | WhatsApp same</li>
     </ul>
   </article>
 </main>

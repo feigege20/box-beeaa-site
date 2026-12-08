@@ -131,8 +131,8 @@ BLOG_4 = {
 </ul>
 
 <h2>Next Steps</h2>
-<p>For custom case OEM, email <a href="mailto:kexin@beeaa.com">kexin@beeaa.com</a> or WhatsApp <a href="https://wa.me/8613590555309">+86 13590555309</a> with: case dimensions, application, quantity, target cost. We provide free 3D design and mold flow analysis for orders 1,000+ units.</p>
-<p>Email: <a href="mailto:kexin@beeaa.com">kexin@beeaa.com</a> | WhatsApp: <a href="https://wa.me/8613590555309">+86 13590555309</a></p>
+<p>For custom case OEM, email <a href="mailto:kexin@beeaa.com">kexin@beeaa.com</a> or WhatsApp <a href="https://wa.me/8613535880002">+86 13535880002</a> with: case dimensions, application, quantity, target cost. We provide free 3D design and mold flow analysis for orders 1,000+ units.</p>
+<p>Email: <a href="mailto:kexin@beeaa.com">kexin@beeaa.com</a> | WhatsApp: <a href="https://wa.me/8613535880002">+86 13535880002</a></p>
 """,
 }
 
@@ -205,7 +205,7 @@ def make_cluster_html(cluster, lang):
       <li>ISO9001, ROHS, CE, SGS, IP67 certified</li>
       <li>OEM/ODM since 2014, 30-45 day delivery</li>
       <li>EXW Shenzhen/FOB Ningbo, T/T 30% deposit</li>
-      <li>kexin@beeaa.com | +86 13590555309 | WhatsApp same</li>
+      <li>kexin@beeaa.com | +86 13535880002 | WhatsApp same</li>
     </ul>
   </article>
 </main>

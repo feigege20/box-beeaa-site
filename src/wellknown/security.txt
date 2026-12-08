@@ -4,7 +4,7 @@
 # Note: replace contact with your security team's actual contact
 
 Contact: mailto:kexin@beeaa.com
-Contact: https://wa.me/8613590555309
+Contact: https://wa.me/8613535880002
 Expires: 2027-12-31T23:59:59z
 Preferred-Languages: en, zh
 Canonical: https://box.beeaa.com/.well-known/security.txt

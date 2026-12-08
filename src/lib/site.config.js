@@ -43,9 +43,9 @@ export const siteConfig = {
   // === 联系信息 ===
   contact: {
     email: "kexin@beeaa.com",
-    phone: "+86 13590555309",
-    whatsapp: "8613590555309",
-    wechat: "13590555309",
+    phone: "+86 13535880002",
+    whatsapp: "8613535880002",
+    wechat: "13535880002",
     main_site: "https://beeaa.com",
   },
 

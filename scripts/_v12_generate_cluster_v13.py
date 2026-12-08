@@ -212,10 +212,10 @@ def make_cluster_html(cluster, lang):
       <li>ISO9001, ROHS, CE, SGS, IP67 certified</li>
       <li>OEM/ODM since 2014, 30-45 day delivery</li>
       <li>EXW Shenzhen/FOB Ningbo, T/T 30% deposit</li>
-      <li>kexin@beeaa.com | +86 13590555309 | WhatsApp same</li>
+      <li>kexin@beeaa.com | +86 13535880002 | WhatsApp same</li>
     </ul>
     <h2>{'Next Steps' if lang == 'en' else '下一步'}</h2>
-    <p>{'Email' if lang == 'en' else '邮件'} <a href="mailto:kexin@beeaa.com">kexin@beeaa.com</a> { 'or' if lang == 'en' else '或'} WhatsApp <a href="https://wa.me/8613590555309">+86 13590555309</a> { 'with your specifications for a 12-hour quote.' if lang == 'en' else '提供您的规格,12 小时内回复报价。'}</p>
+    <p>{'Email' if lang == 'en' else '邮件'} <a href="mailto:kexin@beeaa.com">kexin@beeaa.com</a> { 'or' if lang == 'en' else '或'} WhatsApp <a href="https://wa.me/8613535880002">+86 13535880002</a> { 'with your specifications for a 12-hour quote.' if lang == 'en' else '提供您的规格,12 小时内回复报价。'}</p>
   </article>
 </main>
 <footer><p>© 2026 KeXinMaterials (Guangdong) Co., Ltd. | <a href="/{'zh/' if lang == 'zh' else ''}">Home</a> | {nav_lang_link}</p></footer>

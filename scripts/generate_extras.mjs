@@ -879,7 +879,7 @@ async function generateContactPage(lang) {
 
   const html = renderHead({
     title: t ? "联系客信新材料 | 4 大 B2B 商业服务 | 客信新材料" : "Contact KeXinMaterials | 4 B2B Commercial Services | KeXinMaterials",
-    description: t ? "联系客信新材料获取批发、代理、OEM/ODM 定制、全球供货报价。电话/WhatsApp +86 13590555309, 邮箱 kexin@beeaa.com。12 小时回复。" : "Contact KeXinMaterials for wholesale, agency, OEM/ODM custom, global supply quote. Phone/WhatsApp +86 13590555309, email kexin@beeaa.com. 12-hour reply.",
+    description: t ? "联系客信新材料获取批发、代理、OEM/ODM 定制、全球供货报价。电话/WhatsApp +86 13535880002, 邮箱 kexin@beeaa.com。12 小时回复。" : "Contact KeXinMaterials for wholesale, agency, OEM/ODM custom, global supply quote. Phone/WhatsApp +86 13535880002, email kexin@beeaa.com. 12-hour reply.",
     keywords: siteConfig.keywords.en,
     canonical: `https://${siteConfig.domain}${url}`,
     lang,

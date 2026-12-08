@@ -426,7 +426,7 @@ const FORM_CLIENT_JS = `
 
   function buildWhatsapp() {
     var text = (form.getAttribute('data-whatsapp-prefix') || 'OEM Inquiry: ') + '%0A%0A' + buildSummaryText();
-    return 'https://wa.me/8613590555309?text=' + encodeURIComponent(buildSummaryText());
+    return 'https://wa.me/8613535880002?text=' + encodeURIComponent(buildSummaryText());
   }
 
   // Step navigation

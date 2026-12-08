@@ -159,11 +159,11 @@ BLOG_3_NEW = {
 <li>Custom sample: 7-10 days, $50-200 (refundable on $10K+ order)</li>
 <li>30-day quote validity</li>
 </ul>
-<p>Email <a href="mailto:kexin@beeaa.com">kexin@beeaa.com</a> or WhatsApp <a href="https://wa.me/8613590555309">+86 13590555309</a> to start.</p>
+<p>Email <a href="mailto:kexin@beeaa.com">kexin@beeaa.com</a> or WhatsApp <a href="https://wa.me/8613535880002">+86 13535880002</a> to start.</p>
 
 <h2>About KeXinMaterials</h2>
 <p>KeXinMaterials (Guangdong) Co., Ltd. is a source factory for 9 product lines of protective cases. 18,000㎡ facility, 60+ machines, 20+ patents, ISO9001/ROHS/CE certified. OEM/ODM since 2014, exporting to 50+ countries. EXW Shenzhen / FOB Ningbo / CIF to 30+ major ports. 30-45 day lead time, 2-year warranty, 0.4% defect rate (2024).</p>
-<p>Email: <a href="mailto:kexin@beeaa.com">kexin@beeaa.com</a> | WhatsApp: <a href="https://wa.me/8613590555309">+86 13590555309</a></p>
+<p>Email: <a href="mailto:kexin@beeaa.com">kexin@beeaa.com</a> | WhatsApp: <a href="https://wa.me/8613535880002">+86 13535880002</a></p>
 """,
 }
 
@@ -236,7 +236,7 @@ def make_cluster_html(cluster, lang):
       <li>ISO9001, ROHS, CE, SGS, IP67 certified</li>
       <li>OEM/ODM since 2014, 30-45 day delivery</li>
       <li>EXW Shenzhen/FOB Ningbo, T/T 30% deposit</li>
-      <li>kexin@beeaa.com | +86 13590555309 | WhatsApp same</li>
+      <li>kexin@beeaa.com | +86 13535880002 | WhatsApp same</li>
     </ul>
   </article>
 </main>

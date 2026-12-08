@@ -189,8 +189,8 @@ export function buildPageMeta({ keyword, productLine, lang }) {
   const titleZh = `${keyword.zh} 厂家 | ${productLine.name_zh} 客信新材料`;
   const titleEn = `${enClean(keyword.en)} Manufacturer | ${productLine.name_en} | KeXinMaterials`;
 
-  const descZh = `客信新材料提供 ${keyword.zh}，源头工厂、批发价、OEM/ODM 定制、12h 报价、30-45 天交付。FOB 深圳/EXW 中山，T/T 30% 定金。${productLine.name_zh}，IP67/MIL-SPEC/防爆认证。询 kexin@beeaa.com 或 WhatsApp +86 13590555309。`;
-  const descEn = `KeXinMaterials: ${enClean(keyword.en)} from source factory, wholesale price, OEM/ODM custom, 12h quote, 30-45 day delivery. FOB Shenzhen / EXW Zhongshan, T/T 30% deposit. ${productLine.name_en}, IP67/MIL-SPEC certified. Inquire kexin@beeaa.com or WhatsApp +86 13590555309.`;
+  const descZh = `客信新材料提供 ${keyword.zh}，源头工厂、批发价、OEM/ODM 定制、12h 报价、30-45 天交付。FOB 深圳/EXW 中山，T/T 30% 定金。${productLine.name_zh}，IP67/MIL-SPEC/防爆认证。询 kexin@beeaa.com 或 WhatsApp +86 13535880002。`;
+  const descEn = `KeXinMaterials: ${enClean(keyword.en)} from source factory, wholesale price, OEM/ODM custom, 12h quote, 30-45 day delivery. FOB Shenzhen / EXW Zhongshan, T/T 30% deposit. ${productLine.name_en}, IP67/MIL-SPEC certified. Inquire kexin@beeaa.com or WhatsApp +86 13535880002.`;
 
   return {
     formula,

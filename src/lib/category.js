@@ -159,7 +159,7 @@ export function renderCategoryPage({ productLine, keywords = [], lang = "en" }) 
         name: t ? `如何定制 ${productLine.name_zh} 流程` : `How to Customize ${productLine.name_en}: 5-Step Process`,
         description: t ? `5 步定制流程，从询盘到量产，30-45 天交付。` : `Our 5-step customization process from inquiry to mass production, 30-45 day delivery.`,
         steps: [
-          { title: t ? "提交询盘" : "Submit Inquiry", text: t ? "邮件 kexin@beeaa.com 或 WhatsApp +86 13590555309，提供产品需求 (尺寸、材质、IP 等级、颜色、Logo 印刷等)。我们 12 小时内回复。" : "Email kexin@beeaa.com or WhatsApp +86 13590555309 with product specs (size, material, IP rating, color, logo print). We reply within 12 hours." },
+          { title: t ? "提交询盘" : "Submit Inquiry", text: t ? "邮件 kexin@beeaa.com 或 WhatsApp +86 13535880002，提供产品需求 (尺寸、材质、IP 等级、颜色、Logo 印刷等)。我们 12 小时内回复。" : "Email kexin@beeaa.com or WhatsApp +86 13535880002 with product specs (size, material, IP rating, color, logo print). We reply within 12 hours." },
           { title: t ? "3D 设计与打样" : "3D Design & Sample", text: t ? "3D 设计 3 天完成，物理样品 7-10 天。样品费根据复杂度 $50-200，订单后返还。" : "3D design in 3 days, physical sample in 7-10 days. Sample fee $50-200 based on complexity, refundable on order." },
           { title: t ? "报价与合同" : "Quote & Contract", text: t ? "基于样品确认，提供正式报价 (FOB 深圳 / EXW 中山)。合同条款: T/T 30% 定金 + 70% 发货前。" : "After sample confirmation, we provide formal quote (FOB Shenzhen / EXW Zhongshan). Payment: T/T 30% deposit + 70% before shipment." },
           { title: t ? "开模与量产" : "Tooling & Mass Production", text: t ? "开模 45 天。量产 30-45 天。生产过程提供照片 + 视频更新。第三方验厂 (SGS/BV/TÜV) 可安排。" : "Mold 45 days. Mass production 30-45 days. Photo + video updates during production. Third-party inspection (SGS/BV/TUV) can be arranged." },

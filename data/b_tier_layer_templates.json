@@ -43,7 +43,7 @@
       },
       "contactPoint": {
         "@type": "ContactPoint",
-        "telephone": "+86 13590555309",
+        "telephone": "+86 13535880002",
         "contactType": "sales",
         "email": "kexin@beeaa.com",
         "availableLanguage": ["English", "Chinese", "Japanese", "Spanish", "German"]
@@ -280,7 +280,7 @@
       {"q": "How do I choose the right {primary_keyword}?", "a": "Step 1: Define your equipment's outer dimensions (L×W×H in mm). Step 2: Add 5-10mm clearance on each side for foam thickness. Step 3: Match to a WL series: WL1204 (smallest, 120mm) → WL2005 (medium-small) → WL2808 (medium) → WL3812 (medium-large) → WL5020 (large, 500mm). Step 4: Confirm IP rating (IP65 for indoor, IP67/IP68 for outdoor/water). Step 5: Send your spec to kexin@beeaa.com for a 12-hour quote with our recommendation."},
       {"q": "What are common mistakes when buying {primary_keyword}?", "a": "Top 5 mistakes we see: (1) Choosing by price alone, ignoring that cheap cases often skip IP certification and use brittle ABS that cracks in -10°C. (2) Over-specifying size — buying WL5020 when WL3812 fits, paying 2× for unused space. (3) Ignoring latch type — cheap plastic latches break after 200 cycles vs our 5,000-cycle metal-reinforced. (4) Forgetting the auto-pressure-equalization valve for air-travel use. (5) Not requesting lot certificates — without them, you can't verify the IP rating is real."},
       {"q": "Is {primary_keyword} worth the cost vs alternatives?", "a": "Compared to soft padded bags ($5-20 each, no protection, 6-month lifespan) or aluminum cases ($80-300 each, heavy, dent-prone), our PP/PC cases ($3.50-85 FOB) offer the best ROI for 80% of B2B use cases: IP67 + MIL-STD-810H + 10-year lifespan + lightweight (1-2.5kg empty). Aluminum is better for RF-shielded or ultra-heavy-duty; soft bags are better for one-time use only. Most professional buyers standardize on PP/PC cases."},
-      {"q": "How do I order {primary_keyword} from KeXinMaterials?", "a": "5-step ordering process: (1) Send inquiry to kexin@beeaa.com or WhatsApp +86 13590555309 with your spec (dimensions, equipment to fit, quantity, delivery destination). (2) Receive 12h quote with model recommendation, pricing, lead time, shipping cost. (3) Confirm PO with 30% T/T deposit. (4) Production {lead_time} days. (5) Pay 70% balance, we ship FOB Shenzhen / Ningbo (or EXW pickup). We send QC photos and test reports before shipping. Custom OEM/ODM adds 25-30 days for mold development."}
+      {"q": "How do I order {primary_keyword} from KeXinMaterials?", "a": "5-step ordering process: (1) Send inquiry to kexin@beeaa.com or WhatsApp +86 13535880002 with your spec (dimensions, equipment to fit, quantity, delivery destination). (2) Receive 12h quote with model recommendation, pricing, lead time, shipping cost. (3) Confirm PO with 30% T/T deposit. (4) Production {lead_time} days. (5) Pay 70% balance, we ship FOB Shenzhen / Ningbo (or EXW pickup). We send QC photos and test reports before shipping. Custom OEM/ODM adds 25-30 days for mold development."}
     ],
 
     "faq_zh": [
@@ -288,7 +288,7 @@
       {"q": "如何选择合适的 {primary_keyword}？", "a": "步骤 1：定义设备外尺寸（L×W×H mm）。步骤 2：每边加 5-10mm 间隙给泡沫厚度。步骤 3：匹配 WL 系列：WL1204（最小，120mm）→ WL2005（中小）→ WL2808（中）→ WL3812（中大）→ WL5020（大，500mm）。步骤 4：确认 IP 等级（室内 IP65，户外/水 IP67/IP68）。步骤 5：发需求到 kexin@beeaa.com，12 小时报价含我们推荐。"},
       {"q": "采购 {primary_keyword} 的常见误区？", "a": "我们看到的 5 大误区：(1) 只看价格 — 便宜防护箱常跳过 IP 认证，用脆 ABS 在 -10°C 开裂。(2) 过度规格尺寸 — 用 WL3812 够的买了 WL5020，多付 2× 用不上。(3) 忽略锁扣类型 — 便宜塑料锁扣 200 次后断 vs 我们 5,000 次金属加固。(4) 航空运输忘配自动压力平衡阀。(5) 没要批次证书 — 没有就验证不了 IP 等级真假。"},
       {"q": "{primary_keyword} vs 替代品值不值？", "a": "对比软包（$5-20，无防护，6 个月寿命）或铝箱（$80-300，重，凹痕易损），我们 PP/PC 防护箱（$3.50-85 FOB）80% B2B 用例最佳 ROI：IP67 + MIL-STD-810H + 10 年寿命 + 轻（空 1-2.5kg）。铝箱适合射频屏蔽或超重型；软包仅适合一次性。多数专业买家用 PP/PC 标准化。"},
-      {"q": "如何从客信新材料下 {primary_keyword} 单？", "a": "5 步流程：(1) 发询盘到 kexin@beeaa.com 或 WhatsApp +86 13590555309 附规格（尺寸、待装设备、数量、目的地）。(2) 12 小时内收到报价、型号推荐、价、交期、运费。(3) 30% T/T 定金确认 PO。(4) 生产 {lead_time} 天。(5) 付 70% 余款，FOB 深圳/宁波 出货（或 EXW 自提）。发货前发 QC 照片和测试报告。定制 OEM/ODM 加 25-30 天模具开发。"}
+      {"q": "如何从客信新材料下 {primary_keyword} 单？", "a": "5 步流程：(1) 发询盘到 kexin@beeaa.com 或 WhatsApp +86 13535880002 附规格（尺寸、待装设备、数量、目的地）。(2) 12 小时内收到报价、型号推荐、价、交期、运费。(3) 30% T/T 定金确认 PO。(4) 生产 {lead_time} 天。(5) 付 70% 余款，FOB 深圳/宁波 出货（或 EXW 自提）。发货前发 QC 照片和测试报告。定制 OEM/ODM 加 25-30 天模具开发。"}
     ],
 
     "infographic_title_en": "{primary_keyword}: Buyer Decision Tree",

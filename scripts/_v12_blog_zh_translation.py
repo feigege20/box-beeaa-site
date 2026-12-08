@@ -42,7 +42,7 @@ BLOG_1_ZH = """<h2>2026 出口市场概览</h2>
 <p>5. 评估模块化案例系统,降低长期 SKU 复杂度。</p>
 <h2>关于 KeXinMaterials 出口能力</h2>
 <p>自 2014 年以来,KeXinMaterials 已向 50 多个国家出口 9 大产品线防护箱:军用战术、无人机、仪器、防水、医疗、工程塑料、工具箱、相机/舞台、推车箱。18,000㎡ 工厂、60+ 机器、20+ 专利、ISO9001/ROHS/CE/IP67-68/MIL-STD-810H 认证。EXW 深圳 / FOB 宁波 / CIF 全球 30+ 主要港口。T/T 30% 订金,30-45 天交付。2025 年出口 50,000+ 件,客户复购率 65%。</p>
-<p>邮箱: <a href="mailto:kexin@beeaa.com">kexin@beeaa.com</a> | WhatsApp: <a href="https://wa.me/8613590555309">+86 13590555309</a> (同手机/微信)</p>
+<p>邮箱: <a href="mailto:kexin@beeaa.com">kexin@beeaa.com</a> | WhatsApp: <a href="https://wa.me/8613535880002">+86 13535880002</a> (同手机/微信)</p>
 """
 
 # ============= Blog 2: China Factory Selection ZH =============
@@ -91,8 +91,8 @@ BLOG_2_ZH = """<h2>为什么工厂选择比产品规格更重要</h2>
 <li>与销售 + QC 联系人建立长期合作关系</li>
 </ol>
 <h2>下一步</h2>
-<p>如需工厂评估支持或请求我们的 7 项记分卡,请发邮件 <a href="mailto:kexin@beeaa.com">kexin@beeaa.com</a> 或 WhatsApp <a href="https://wa.me/8613590555309">+86 13590555309</a>。我们提供免费工厂参观 (深圳/宁波) 和第三方审核协调。</p>
-<p>Email: <a href="mailto:kexin@beeaa.com">kexin@beeaa.com</a> | WhatsApp: <a href="https://wa.me/8613590555309">+86 13590555309</a></p>
+<p>如需工厂评估支持或请求我们的 7 项记分卡,请发邮件 <a href="mailto:kexin@beeaa.com">kexin@beeaa.com</a> 或 WhatsApp <a href="https://wa.me/8613535880002">+86 13535880002</a>。我们提供免费工厂参观 (深圳/宁波) 和第三方审核协调。</p>
+<p>Email: <a href="mailto:kexin@beeaa.com">kexin@beeaa.com</a> | WhatsApp: <a href="https://wa.me/8613535880002">+86 13535880002</a></p>
 """
 
 # ============= Blog 3: Drone Case Buying Guide ZH =============
@@ -166,8 +166,8 @@ BLOG_3_ZH = """<h2>为什么需要专用无人机防护箱</h2>
 </ul>
 <p>价格: 中级 SKU $95-180 (100 件 MOQ)。</p>
 <h2>下一步</h2>
-<p>如需报价、3D 海绵设计预览或工厂参观,请发邮件 <a href="mailto:kexin@beeaa.com">kexin@beeaa.com</a> 或 WhatsApp <a href="https://wa.me/8613590555309">+86 13590555309</a>。提供您的无人机型号 + 配件清单,12 小时内回复。</p>
-<p>Email: <a href="mailto:kexin@beeaa.com">kexin@beeaa.com</a> | WhatsApp: <a href="https://wa.me/8613590555309">+86 13590555309</a></p>
+<p>如需报价、3D 海绵设计预览或工厂参观,请发邮件 <a href="mailto:kexin@beeaa.com">kexin@beeaa.com</a> 或 WhatsApp <a href="https://wa.me/8613535880002">+86 13535880002</a>。提供您的无人机型号 + 配件清单,12 小时内回复。</p>
+<p>Email: <a href="mailto:kexin@beeaa.com">kexin@beeaa.com</a> | WhatsApp: <a href="https://wa.me/8613535880002">+86 13535880002</a></p>
 """
 
 # ============= Blog 4: IP67 vs IP68 vs MIL-SPEC ZH =============
@@ -287,8 +287,8 @@ BLOG_4_ZH = """<h2>为什么保护标准很重要</h2>
 <li><strong>新趋势</strong>: 可持续材料 + 循环回收 (50% 欧盟订单)</li>
 </ul>
 <h2>下一步</h2>
-<p>不确定哪个标准适合您的应用?发邮件 <a href="mailto:kexin@beeaa.com">kexin@beeaa.com</a> 或 WhatsApp <a href="https://wa.me/8613590555309">+86 13590555309</a> 描述您的使用场景、环境和设备。我们 12 小时内回复推荐标准 + 测试报告样例。</p>
-<p>Email: <a href="mailto:kexin@beeaa.com">kexin@beeaa.com</a> | WhatsApp: <a href="https://wa.me/8613590555309">+86 13590555309</a></p>
+<p>不确定哪个标准适合您的应用?发邮件 <a href="mailto:kexin@beeaa.com">kexin@beeaa.com</a> 或 WhatsApp <a href="https://wa.me/8613535880002">+86 13535880002</a> 描述您的使用场景、环境和设备。我们 12 小时内回复推荐标准 + 测试报告样例。</p>
+<p>Email: <a href="mailto:kexin@beeaa.com">kexin@beeaa.com</a> | WhatsApp: <a href="https://wa.me/8613535880002">+86 13535880002</a></p>
 """
 
 # ============= Blog 5: Sustainable Cases 2026 ZH =============
@@ -379,8 +379,8 @@ BLOG_5_ZH = """<h2>2026 可持续防护箱市场概览</h2>
 </ul>
 <p>所有 9 个产品线符合 ROHS、REACH SVHC,持有 ISO 14001:2015 认证。2025 年 28% 订单使用再生材料,2026 年目标 40%。</p>
 <h2>下一步</h2>
-<p>如需可持续性文档、闭环回收计划详情或碳中和运输报价,请发邮件 <a href="mailto:kexin@beeaa.com">kexin@beeaa.com</a> 或 WhatsApp <a href="https://wa.me/8613590555309">+86 13590555309</a>。</p>
-<p>Email: <a href="mailto:kexin@beeaa.com">kexin@beeaa.com</a> | WhatsApp: <a href="https://wa.me/8613590555309">+86 13590555309</a></p>
+<p>如需可持续性文档、闭环回收计划详情或碳中和运输报价,请发邮件 <a href="mailto:kexin@beeaa.com">kexin@beeaa.com</a> 或 WhatsApp <a href="https://wa.me/8613535880002">+86 13535880002</a>。</p>
+<p>Email: <a href="mailto:kexin@beeaa.com">kexin@beeaa.com</a> | WhatsApp: <a href="https://wa.me/8613535880002">+86 13535880002</a></p>
 """
 
 

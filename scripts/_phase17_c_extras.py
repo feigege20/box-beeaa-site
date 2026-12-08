@@ -154,7 +154,7 @@ MARKETS = [
 FAQ_ZH = [
     ("客信新材料是工厂还是贸易商?", "客信新材料是源头工厂,18,000㎡ 厂房,自有材料改性、模具、注塑/滚塑、装配到出货全流程。2014 年成立,不是贸易商。"),
     ("支持 OEM/ODM 吗?", "支持。3D 设计 3 天、打样 7-10 天、开模 45 天、量产 30 天。MOQ 标准 SKU 50 件,定制 300 件,FOB 深圳 / 宁波港。"),
-    ("如何询盘?", "邮件 kexin@beeaa.com 或 WhatsApp +86 13590555309,12 小时内回复。请提供: 数量 / 尺寸 / 用途 / 认证要求。"),
+    ("如何询盘?", "邮件 kexin@beeaa.com 或 WhatsApp +86 13535880002,12 小时内回复。请提供: 数量 / 尺寸 / 用途 / 认证要求。"),
     ("MOQ 是多少?", "标准 SKU 50-100 pcs,定制 300 pcs。混批 (3-5 SKU) 100 pcs 起订。"),
     ("工厂在哪里?", "广东中山,18,000㎡ 自建厂房。13,000㎡ 生产 + 5,000㎡ 仓库。"),
     ("有什么认证?", "ISO9001 质量管理体系 / ROHS / CE / SGS / MAC / IP67 / 加州 65。20+ 外观设计专利。"),
@@ -171,13 +171,13 @@ FAQ_ZH = [
     ("海外仓发货?", "可对接亚马逊 FBA / 海外仓。海外仓 3PL 合作伙伴:美国 / 德国 / 沙特 / 日本。"),
     ("Logo 定制?", "丝印 / 激光雕刻 / 模具咬花,3 种方式。MOQ 100 件起,免费打样。"),
     ("能否 FOB / CIF / DDP?", "支持 FOB 深圳 / 宁波。CIF / DDP 可代订但建议 FOB 自订海运更灵活。"),
-    ("联系信息?", "邮箱: kexin@beeaa.com / 电话/微信/WhatsApp: +86 13590555309 / 主站: https://beeaa.com"),
+    ("联系信息?", "邮箱: kexin@beeaa.com / 电话/微信/WhatsApp: +86 13535880002 / 主站: https://beeaa.com"),
 ]
 
 FAQ_EN = [
     ("Is KeXinMaterials a factory or trader?", "KeXinMaterials is a source factory with 18,000㎡ facility, self-owned material compounding, mold, injection/rotomolding, assembly, and shipping. Established 2014, not a trader."),
     ("Do you support OEM/ODM?", "Yes. 3D design 3 days, sampling 7-10 days, mold 45 days, mass production 30 days. MOQ 50 pcs standard, 300 pcs custom. FOB Shenzhen/Ningbo Port."),
-    ("How to inquire?", "Email kexin@beeaa.com or WhatsApp +86 13590555309, 12-hour reply. Please provide: qty / size / use case / certification required."),
+    ("How to inquire?", "Email kexin@beeaa.com or WhatsApp +86 13535880002, 12-hour reply. Please provide: qty / size / use case / certification required."),
     ("What's the MOQ?", "Standard SKU 50-100 pcs, custom 300 pcs. Mixed batch (3-5 SKUs) 100 pcs min."),
     ("Where is the factory?", "Zhongshan, Guangdong. 18,000㎡ self-built facility: 13,000㎡ production + 5,000㎡ warehouse."),
     ("What certifications?", "ISO9001 / ROHS / CE / SGS / MAC / IP67 / California Prop 65. 20+ design patents."),
@@ -194,7 +194,7 @@ FAQ_EN = [
     ("Overseas warehouse?", "FBA / overseas warehouse compatible. 3PL partners: USA / Germany / Saudi / Japan."),
     ("Logo customization?", "Silk print / laser engraving / mold texture, 3 options. MOQ 100 pcs, free proofing."),
     ("FOB / CIF / DDP?", "FOB Shenzhen / Ningbo supported. CIF / DDP available but FOB is more flexible for sea freight."),
-    ("Contact info?", "Email: kexin@beeaa.com / Phone/WeChat/WhatsApp: +86 13590555309 / Main store: https://beeaa.com"),
+    ("Contact info?", "Email: kexin@beeaa.com / Phone/WeChat/WhatsApp: +86 13535880002 / Main store: https://beeaa.com"),
 ]
 
 
@@ -286,7 +286,7 @@ def make_intent_page(intent: dict, lang: str, parts: dict) -> str:
 <p class="lead">{lead}</p>
 <div class="btn-group" style="margin-top:1.5rem;">
   <a href="mailto:kexin@beeaa.com?subject={intent['name_zh']} 询盘" class="btn btn-lg cta-orange">📧 邮件询盘</a>
-  <a href="https://wa.me/8613590555309" class="btn btn-lg cta-green" target="_blank" rel="noopener">💬 WhatsApp</a>
+  <a href="https://wa.me/8613535880002" class="btn btn-lg cta-green" target="_blank" rel="noopener">💬 WhatsApp</a>
   <a href="/zh/oem/" class="btn btn-lg" style="background:#3B5BFF;color:#FFFFFF;">🚀 OEM/ODM 定制</a>
 </div>
 </div>
@@ -367,7 +367,7 @@ def make_intent_page(intent: dict, lang: str, parts: dict) -> str:
   <p style="color:#CBD5E1;">源头工厂 · 30 天交付 · 12 小时响应</p>
   <div class="btn-group">
     <a href="mailto:kexin@beeaa.com?subject={intent['name_zh']} 询盘" class="btn btn-lg cta-orange">📧 邮件询盘</a>
-    <a href="https://wa.me/8613590555309" class="btn btn-lg cta-green" target="_blank" rel="noopener">💬 WhatsApp</a>
+    <a href="https://wa.me/8613535880002" class="btn btn-lg cta-green" target="_blank" rel="noopener">💬 WhatsApp</a>
   </div>
 </div>
 </section>
@@ -381,7 +381,7 @@ def make_intent_page(intent: dict, lang: str, parts: dict) -> str:
 <p class="lead">{lead}</p>
 <div class="btn-group" style="margin-top:1.5rem;">
   <a href="mailto:kexin@beeaa.com?subject={intent['name_en']} inquiry" class="btn btn-lg cta-orange">📧 Email Inquiry</a>
-  <a href="https://wa.me/8613590555309" class="btn btn-lg cta-green" target="_blank" rel="noopener">💬 WhatsApp</a>
+  <a href="https://wa.me/8613535880002" class="btn btn-lg cta-green" target="_blank" rel="noopener">💬 WhatsApp</a>
   <a href="/oem/" class="btn btn-lg" style="background:#3B5BFF;color:#FFFFFF;">🚀 OEM/ODM Custom</a>
 </div>
 </div>
@@ -462,7 +462,7 @@ def make_intent_page(intent: dict, lang: str, parts: dict) -> str:
   <p style="color:#CBD5E1;">Source Factory · 30-Day Delivery · 12-Hour Response</p>
   <div class="btn-group">
     <a href="mailto:kexin@beeaa.com?subject={intent['name_en']} inquiry" class="btn btn-lg cta-orange">📧 Email Inquiry</a>
-    <a href="https://wa.me/8613590555309" class="btn btn-lg cta-green" target="_blank" rel="noopener">💬 WhatsApp</a>
+    <a href="https://wa.me/8613535880002" class="btn btn-lg cta-green" target="_blank" rel="noopener">💬 WhatsApp</a>
   </div>
 </div>
 </section>
@@ -524,7 +524,7 @@ def make_market_page(market: dict, lang: str, parts: dict) -> str:
 <p class="lead">{lead}</p>
 <div class="btn-group" style="margin-top:1.5rem;">
   <a href="mailto:kexin@beeaa.com?subject={market['name_zh']} 询盘" class="btn btn-lg cta-orange">📧 邮件询盘</a>
-  <a href="https://wa.me/8613590555309" class="btn btn-lg cta-green" target="_blank" rel="noopener">💬 WhatsApp</a>
+  <a href="https://wa.me/8613535880002" class="btn btn-lg cta-green" target="_blank" rel="noopener">💬 WhatsApp</a>
   <a href="/zh/export/" class="btn btn-lg" style="background:#3B5BFF;color:#FFFFFF;">🌍 全球供货</a>
 </div>
 </div>
@@ -585,7 +585,7 @@ def make_market_page(market: dict, lang: str, parts: dict) -> str:
   <p style="color:#CBD5E1;">源头工厂 · {market['countries_zh']} · {market['cert_zh']}</p>
   <div class="btn-group">
     <a href="mailto:kexin@beeaa.com?subject={market['name_zh']} 询盘" class="btn btn-lg cta-orange">📧 邮件询盘</a>
-    <a href="https://wa.me/8613590555309" class="btn btn-lg cta-green" target="_blank" rel="noopener">💬 WhatsApp</a>
+    <a href="https://wa.me/8613535880002" class="btn btn-lg cta-green" target="_blank" rel="noopener">💬 WhatsApp</a>
   </div>
 </div>
 </section>
@@ -599,7 +599,7 @@ def make_market_page(market: dict, lang: str, parts: dict) -> str:
 <p class="lead">{lead}</p>
 <div class="btn-group" style="margin-top:1.5rem;">
   <a href="mailto:kexin@beeaa.com?subject={market['name_en']} inquiry" class="btn btn-lg cta-orange">📧 Email Inquiry</a>
-  <a href="https://wa.me/8613590555309" class="btn btn-lg cta-green" target="_blank" rel="noopener">💬 WhatsApp</a>
+  <a href="https://wa.me/8613535880002" class="btn btn-lg cta-green" target="_blank" rel="noopener">💬 WhatsApp</a>
   <a href="/export/" class="btn btn-lg" style="background:#3B5BFF;color:#FFFFFF;">🌍 Global Supply</a>
 </div>
 </div>
@@ -660,7 +660,7 @@ def make_market_page(market: dict, lang: str, parts: dict) -> str:
   <p style="color:#CBD5E1;">Source Factory · {market['countries_en']} · {market['cert_en']}</p>
   <div class="btn-group">
     <a href="mailto:kexin@beeaa.com?subject={market['name_en']} inquiry" class="btn btn-lg cta-orange">📧 Email Inquiry</a>
-    <a href="https://wa.me/8613590555309" class="btn btn-lg cta-green" target="_blank" rel="noopener">💬 WhatsApp</a>
+    <a href="https://wa.me/8613535880002" class="btn btn-lg cta-green" target="_blank" rel="noopener">💬 WhatsApp</a>
   </div>
 </div>
 </section>
@@ -718,7 +718,7 @@ def make_faq_page(faq_data: list, lang: str, parts: dict) -> str:
 <p class="lead">{lead}</p>
 <div class="btn-group" style="margin-top:1.5rem;">
   <a href="mailto:kexin@beeaa.com?subject=FAQ 询盘" class="btn btn-lg cta-orange">📧 邮件询盘</a>
-  <a href="https://wa.me/8613590555309" class="btn btn-lg cta-green" target="_blank" rel="noopener">💬 WhatsApp</a>
+  <a href="https://wa.me/8613535880002" class="btn btn-lg cta-green" target="_blank" rel="noopener">💬 WhatsApp</a>
 </div>
 </div>
 </section>
@@ -747,7 +747,7 @@ def make_faq_page(faq_data: list, lang: str, parts: dict) -> str:
   <p style="color:#CBD5E1;">12 小时内回复</p>
   <div class="btn-group">
     <a href="mailto:kexin@beeaa.com?subject=FAQ 询盘" class="btn btn-lg cta-orange">📧 邮件询盘</a>
-    <a href="https://wa.me/8613590555309" class="btn btn-lg cta-green" target="_blank" rel="noopener">💬 WhatsApp</a>
+    <a href="https://wa.me/8613535880002" class="btn btn-lg cta-green" target="_blank" rel="noopener">💬 WhatsApp</a>
   </div>
 </div>
 </section>
@@ -761,7 +761,7 @@ def make_faq_page(faq_data: list, lang: str, parts: dict) -> str:
 <p class="lead">{lead}</p>
 <div class="btn-group" style="margin-top:1.5rem;">
   <a href="mailto:kexin@beeaa.com?subject=FAQ inquiry" class="btn btn-lg cta-orange">📧 Email Inquiry</a>
-  <a href="https://wa.me/8613590555309" class="btn btn-lg cta-green" target="_blank" rel="noopener">💬 WhatsApp</a>
+  <a href="https://wa.me/8613535880002" class="btn btn-lg cta-green" target="_blank" rel="noopener">💬 WhatsApp</a>
 </div>
 </div>
 </section>
@@ -790,7 +790,7 @@ def make_faq_page(faq_data: list, lang: str, parts: dict) -> str:
   <p style="color:#CBD5E1;">12-hour response</p>
   <div class="btn-group">
     <a href="mailto:kexin@beeaa.com?subject=FAQ inquiry" class="btn btn-lg cta-orange">📧 Email Inquiry</a>
-    <a href="https://wa.me/8613590555309" class="btn btn-lg cta-green" target="_blank" rel="noopener">💬 WhatsApp</a>
+    <a href="https://wa.me/8613535880002" class="btn btn-lg cta-green" target="_blank" rel="noopener">💬 WhatsApp</a>
   </div>
 </div>
 </section>
